@@ -1,0 +1,89 @@
+﻿category,stage,title,arxiv_id,file
+01_surveys_and_landscape,stage-1,"AI for Mathematics: Progress, Challenges, and Prospects",,01_surveys_and_landscape/01_AI_for_Mathematics_Progress_Challenges_and_Prospects.pdf
+01_surveys_and_landscape,stage-1,Mathematical Reasoning in Large Language Models,,01_surveys_and_landscape/02_Mathematical_Reasoning_in_LLMs.pdf
+01_surveys_and_landscape,stage-1,A Survey on Large Language Models for Mathematical Reasoning,,01_surveys_and_landscape/03_LLMs_for_Mathematical_Reasoning_Survey.pdf
+01_surveys_and_landscape,stage-1,A Survey on LLMs in Automated Theorem Proving,,01_surveys_and_landscape/04_LLMs_in_Automated_Theorem_Proving_Survey.pdf
+01_surveys_and_landscape,stage-1,A Survey on LLM Symbolic Reasoning,,01_surveys_and_landscape/05_LLM_Symbolic_Reasoning_Survey.pdf
+01_surveys_and_landscape,stage-1,Mathematical Methods and Human Thought in the Age of AI,,01_surveys_and_landscape/06_Mathematical_Methods_and_Human_Thought_in_AI_Age.pdf
+01_surveys_and_landscape,stage-1,Shaping the Future of Mathematics with AI,,01_surveys_and_landscape/07_Shaping_the_Future_of_Mathematics_with_AI.pdf
+01_surveys_and_landscape,stage-2,Thinking Machines: Mathematical Reasoning in the Age of LLMs,2508.00459,01_surveys_and_landscape/R01_Thinking_Machines_Math_Reasoning_LLMs.pdf
+02_foundations_and_classics,stage-1,Formal Mathematical Reasoning: A New Frontier in AI,,02_foundations_and_classics/F1_Formal_Mathematical_Reasoning_New_Frontier.pdf
+02_foundations_and_classics,stage-1,Generative Language Modeling for Automated Theorem Proving (GPT-f),,02_foundations_and_classics/F2_GPT-f_Generative_LM_for_ATP.pdf
+02_foundations_and_classics,stage-1,Solving Quantitative Reasoning Problems with Language Models (Minerva),,02_foundations_and_classics/F3_Minerva_Quantitative_Reasoning.pdf
+02_foundations_and_classics,stage-1,"Draft, Sketch, and Prove: Guiding Formal Theorem Provers with Informal Proofs",,02_foundations_and_classics/F4_Draft_Sketch_and_Prove.pdf
+02_foundations_and_classics,stage-1,Llemma: An Open Language Model for Mathematics,,02_foundations_and_classics/F5_Llemma_Open_LM_for_Mathematics.pdf
+03_benchmarks,stage-1,Beyond Benchmarks: MathArena as an Evaluation Platform for Mathematics with LLMs,,03_benchmarks/08_MathArena.pdf
+03_benchmarks,stage-1,FrontierMath: A Benchmark for Evaluating Advanced Mathematical Reasoning in AI,,03_benchmarks/09_FrontierMath.pdf
+03_benchmarks,stage-1,FirstProof Benchmark,,03_benchmarks/10_FirstProof_Benchmark.pdf
+03_benchmarks,stage-1,FirstProof Solutions and Comments,,03_benchmarks/11_FirstProof_Solutions_Comments.pdf
+03_benchmarks,stage-1,PutnamBench,,03_benchmarks/12_PutnamBench.pdf
+03_benchmarks,stage-1,SorryDB: Can AI Provers Complete Real-World Lean Theorems?,,03_benchmarks/13_SorryDB.pdf
+03_benchmarks,stage-1,FormalProofBench,,03_benchmarks/14_FormalProofBench.pdf
+03_benchmarks,stage-1,Live Mathematician Bench,,03_benchmarks/15_Live_Mathematician_Bench.pdf
+03_benchmarks,stage-1,miniF2F: a cross-system benchmark for formal Olympiad-level mathematics,,03_benchmarks/39_miniF2F.pdf
+03_benchmarks,stage-1,ProofNet: Autoformalizing and Formally Proving Undergraduate-Level Mathematics,,03_benchmarks/40_ProofNet.pdf
+03_benchmarks,stage-2,Formal Conjectures: An Open and Evolving Benchmark for Verified Discovery in Mathematics,2605.13171,03_benchmarks/R06_Formal_Conjectures.pdf
+03_benchmarks,stage-2,"LemmaBench: A Live, Research-Level Benchmark to Evaluate LLM Capabilities in Mathematics",2602.24173,03_benchmarks/R07_LemmaBench.pdf
+03_benchmarks,stage-2,FATE: A Formal Benchmark Series for Frontier Algebra of Multiple Difficulty Levels,2511.02872,03_benchmarks/R08_FATE_Formal_Algebra_Benchmark.pdf
+03_benchmarks,stage-2,MathAtlas: A Benchmark for Autoformalization in the Wild,2605.14061,03_benchmarks/R09_MathAtlas.pdf
+03_benchmarks,stage-2,Towards Robust Mathematical Reasoning (IMO-Bench / IMO-ProofBench),2511.01846,03_benchmarks/R10_IMO_Bench_Robust_Reasoning.pdf
+03_benchmarks,stage-2,CombiBench: Benchmarking LLM Capability for Combinatorial Mathematics,2505.03171,03_benchmarks/R11_CombiBench.pdf
+04_provers_and_models,stage-1,DeepSeek-Prover-V2,,04_provers_and_models/16_DeepSeek_Prover_V2.pdf
+04_provers_and_models,stage-1,Goedel-Prover-V2,,04_provers_and_models/17_Goedel_Prover_V2.pdf
+04_provers_and_models,stage-1,OProver,,04_provers_and_models/18_OProver.pdf
+04_provers_and_models,stage-1,Discover and Prove,,04_provers_and_models/19_Discover_and_Prove.pdf
+04_provers_and_models,stage-1,Advancing Mathematics Research with AI-Driven Formal Proof Search,,04_provers_and_models/20_AI_Driven_Formal_Proof_Search.pdf
+04_provers_and_models,stage-1,Hilbert,,04_provers_and_models/21_Hilbert.pdf
+04_provers_and_models,stage-1,LeanConjecturer,,04_provers_and_models/22_LeanConjecturer.pdf
+04_provers_and_models,stage-1,DeepSeek-Prover-V1.5: Proof Assistant Feedback for RL and MCTS,,04_provers_and_models/41_DeepSeek_Prover_V1.5.pdf
+04_provers_and_models,stage-1,Seed-Prover: Deep and Broad Reasoning for Automated Theorem Proving,,04_provers_and_models/42_Seed_Prover.pdf
+04_provers_and_models,stage-2,Seed-Prover 1.5: Mastering Undergraduate-Level Theorem Proving via Learning from Experience,2512.17260,04_provers_and_models/R12_Seed_Prover_1.5.pdf
+04_provers_and_models,stage-2,Aristotle: IMO-level Automated Theorem Proving,2510.01346,04_provers_and_models/R13_Aristotle_Harmonic.pdf
+04_provers_and_models,stage-2,DeepSeekMath-V2: Towards Self-Verifiable Mathematical Reasoning,2511.22570,04_provers_and_models/R14_DeepSeekMath_V2.pdf
+04_provers_and_models,stage-2,Goedel-Architect: Streamlining Formal Theorem Proving with Blueprint Generation and Refinement,2606.06468,04_provers_and_models/R15_Goedel_Architect.pdf
+05_agentic_frameworks_and_systems,stage-1,AI co-mathematician,,05_agentic_frameworks_and_systems/29_AI_Co_Mathematician.pdf
+05_agentic_frameworks_and_systems,stage-1,Towards Autonomous Mathematics Research,,05_agentic_frameworks_and_systems/30_Aletheia_Towards_Autonomous_Mathematics_Research.pdf
+05_agentic_frameworks_and_systems,stage-1,Aletheia tackles FirstProof autonomously,,05_agentic_frameworks_and_systems/31_Aletheia_FirstProof.pdf
+05_agentic_frameworks_and_systems,stage-1,OpenAI FirstProof Submissions,,05_agentic_frameworks_and_systems/32_OpenAI_FirstProof.pdf
+05_agentic_frameworks_and_systems,stage-1,RMA: an Agentic System for Research-Level Mathematical Problems,,05_agentic_frameworks_and_systems/33_RMA.pdf
+05_agentic_frameworks_and_systems,stage-2,LEAP: Supercharging LLMs for Formal Mathematics with Agentic Frameworks,2606.03303,05_agentic_frameworks_and_systems/R16_LEAP_Agentic_Formal_Math.pdf
+05_agentic_frameworks_and_systems,stage-2,Numina-Lean-Agent: An Open and General Agentic Reasoning System for Formal Mathematics,2601.14027,05_agentic_frameworks_and_systems/R17_Numina_Lean_Agent.pdf
+05_agentic_frameworks_and_systems,stage-2,A Minimal Agent for Automated Theorem Proving (AxProverBase),2602.24273,05_agentic_frameworks_and_systems/R18_Minimal_Agent_ATP.pdf
+05_agentic_frameworks_and_systems,stage-2,Ax-Prover: A Deep Reasoning Agentic Framework for Theorem Proving in Mathematics and Quantum Physics,2510.12787,05_agentic_frameworks_and_systems/R19_Ax_Prover.pdf
+05_agentic_frameworks_and_systems,stage-2,Mechanic: Sorrifier-Driven Formal Decomposition Workflow for Automated Theorem Proving,2603.24465,05_agentic_frameworks_and_systems/R20_Mechanic.pdf
+05_agentic_frameworks_and_systems,stage-2,HERMES: Towards Efficient and Verifiable Mathematical Reasoning in LLMs,2511.18760,05_agentic_frameworks_and_systems/R21_HERMES.pdf
+05_agentic_frameworks_and_systems,stage-2,LeanAgent: Lifelong Learning for Formal Theorem Proving,2410.06209,05_agentic_frameworks_and_systems/R34_LeanAgent.pdf
+05_agentic_frameworks_and_systems,stage-2,DreamProver: Evolving Transferable Lemma Libraries via a Wake-Sleep Theorem-Proving Agent,2604.26311,05_agentic_frameworks_and_systems/R35_DreamProver.pdf
+05_agentic_frameworks_and_systems,stage-2,APRIL: Learning to Repair Lean Proofs from Compiler Feedback,2602.02990,05_agentic_frameworks_and_systems/R36_APRIL_Lean_Proof_Repair.pdf
+05_agentic_frameworks_and_systems,stage-2,ProofOptimizer: Training Language Models to Simplify Proofs without Human Demonstrations,2510.15700,05_agentic_frameworks_and_systems/R37_ProofOptimizer.pdf
+05_agentic_frameworks_and_systems,stage-2,Lean Refactor: Multi-Objective Controllable Proof Optimization via Agentic Strategy Search,2605.20244,05_agentic_frameworks_and_systems/R38_Lean_Refactor.pdf
+06_autoformalization_and_faithfulness,stage-2,LeanMarathon: Toward Reliable AI Co-Mathematicians through Long-Horizon Lean Autoformalization,2606.05400,06_autoformalization_and_faithfulness/R22_LeanMarathon.pdf
+06_autoformalization_and_faithfulness,stage-2,ReForm: Reflective Autoformalization with Prospective Bounded Sequence Optimization,2510.24592,06_autoformalization_and_faithfulness/R23_ReForm.pdf
+06_autoformalization_and_faithfulness,stage-2,ProofFlow: A Dependency Graph Approach to Faithful Proof Autoformalization,2510.15981,06_autoformalization_and_faithfulness/R24_ProofFlow.pdf
+06_autoformalization_and_faithfulness,stage-2,Do LLMs Game Formalization? Evaluating Faithfulness in Logical Reasoning,2604.19459,06_autoformalization_and_faithfulness/R25_Do_LLMs_Game_Formalization.pdf
+06_autoformalization_and_faithfulness,stage-2,130k Lines of Formal Topology in Two Weeks: Simple and Cheap Autoformalization for Everyone?,2601.03298,06_autoformalization_and_faithfulness/R26_130k_Formal_Topology_Two_Weeks.pdf
+06_autoformalization_and_faithfulness,stage-2,Evaluating the Robustness of Proof Autoformalization in Lean 4,2606.14867,06_autoformalization_and_faithfulness/R39_Robustness_Proof_Autoformalization.pdf
+07_retrieval_and_tools,stage-1,LeanDojo / ReProver,,07_retrieval_and_tools/23_LeanDojo_ReProver.pdf
+07_retrieval_and_tools,stage-1,Lean Copilot,,07_retrieval_and_tools/24_Lean_Copilot.pdf
+07_retrieval_and_tools,stage-1,Semantic Search over 9 Million Mathematical Theorems,,07_retrieval_and_tools/25_TheoremSearch.pdf
+07_retrieval_and_tools,stage-1,LeanSearch V2: Semantic Search Engine for Lean / Mathlib,,07_retrieval_and_tools/44_LeanSearch_V2.pdf
+07_retrieval_and_tools,stage-2,Lean Finder: Semantic Search for Mathlib That Understands User Intents,2510.15940,07_retrieval_and_tools/R27_Lean_Finder.pdf
+07_retrieval_and_tools,stage-2,Combining Textual and Structural Information for Premise Selection in Lean,2510.23637,07_retrieval_and_tools/R28_Premise_Selection_Textual_Structural.pdf
+08_reasoning_and_test_time_scaling,stage-2,PRISM: Pushing the Frontier of Deep Think via Process Reward Model-Guided Inference,2603.02479,08_reasoning_and_test_time_scaling/R29_PRISM_Deep_Think.pdf
+08_reasoning_and_test_time_scaling,stage-2,Escaping the Cognitive Well: Efficient Competition Math with Off-the-Shelf Models,2602.16793,08_reasoning_and_test_time_scaling/R30_Escaping_Cognitive_Well.pdf
+08_reasoning_and_test_time_scaling,stage-2,Understanding and Steering the Cognitive Behaviors of Reasoning Models at Test-Time,2512.24574,08_reasoning_and_test_time_scaling/R31_Steering_Cognitive_Behaviors_Reasoning.pdf
+09_research_level_and_discovery,stage-1,AlphaEvolve: A Coding Agent for Scientific and Algorithmic Discovery,,09_research_level_and_discovery/26_AlphaEvolve.pdf
+09_research_level_and_discovery,stage-1,Mathematical Exploration and Discovery at Scale,,09_research_level_and_discovery/27_Mathematical_Exploration_and_Discovery_at_Scale.pdf
+09_research_level_and_discovery,stage-1,AlphaGeometry2,,09_research_level_and_discovery/28_AlphaGeometry2.pdf
+09_research_level_and_discovery,stage-1,OpenAI Erdos Unit Distance Thinking Log,,09_research_level_and_discovery/34_OpenAI_Erdos_Unit_Distance_Thinking_Log.pdf
+09_research_level_and_discovery,stage-1,OpenAI Erdos Unit Distance Companion Remarks,,09_research_level_and_discovery/35_OpenAI_Erdos_Unit_Distance_Companion_Remarks.pdf
+09_research_level_and_discovery,stage-1,OpenAI AI-Written Proof for Unit Distance,,09_research_level_and_discovery/36_OpenAI_Erdos_Unit_Distance_AI_Written_Proof.pdf
+09_research_level_and_discovery,stage-1,Remarks on the Disproof of the Unit Distance Conjecture,,09_research_level_and_discovery/37_Remarks_on_Disproof_of_Unit_Distance_Conjecture.pdf
+09_research_level_and_discovery,stage-1,Sawin paper related to unit distance context,,09_research_level_and_discovery/38_Sawin_Unit_Distance_Context.pdf
+09_research_level_and_discovery,stage-1,Semi-Autonomous Mathematics Discovery with Gemini: A Case Study on the Erdős Problems,,09_research_level_and_discovery/43_Semi_Autonomous_Math_Discovery_Gemini_Erdos.pdf
+09_research_level_and_discovery,stage-2,The Agentic Researcher: A Practical Guide to AI-Assisted Research in Mathematics and Machine Learning,2603.15914,09_research_level_and_discovery/R02_The_Agentic_Researcher.pdf
+09_research_level_and_discovery,stage-2,Artificial Intelligence and the Structure of Mathematics,2604.06107,09_research_level_and_discovery/R03_AI_and_Structure_of_Mathematics.pdf
+09_research_level_and_discovery,stage-2,k-server-bench: Automating Potential Discovery for the k-Server Conjecture,2604.07240,09_research_level_and_discovery/R04_k_server_bench.pdf
+09_research_level_and_discovery,stage-2,Aria: An Agent for Retrieval and Iterative Auto-Formalization via Dependency Graph,2510.04520,09_research_level_and_discovery/R05_Aria_Conjecture_Formalization.pdf
+09_research_level_and_discovery,stage-2,Learning to Disprove: Formal Counterexample Generation with Large Language Models,2603.19514,09_research_level_and_discovery/R32_Learning_to_Disprove.pdf
+09_research_level_and_discovery,stage-2,Automated Conjecture Resolution with Formal Verification,2604.03789,09_research_level_and_discovery/R33_Automated_Conjecture_Resolution.pdf
