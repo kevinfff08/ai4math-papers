@@ -15,21 +15,17 @@ AI for Mathematics 方向的精选论文库,按主题分类。覆盖:形式定�
 8. [推理与测试时扩展  Reasoning & Test-time Scaling](#8-08_reasoning_and_test_time_scaling) — 3 篇
 9. [研究级数学与发现  Research-level Math & Discovery](#9-09_research_level_and_discovery) — 17 篇
 
-## 📘 Lean 学习资料 (Learning Resources)
-
-入门 Lean 4 形式化的在线教材(免费):
+## Lean 学习资料
 
 | 资料 | 语言 | 链接 |
 |---|---|---|
 | Theorem Proving in Lean 4(官方教程) | 英文 | [leanprover.github.io](https://leanprover.github.io/theorem_proving_in_lean4/) |
 | Lean 4 定理证明(中文版) | 中文 | [leanprover.cn/tp-lean-zh](https://www.leanprover.cn/tp-lean-zh/) |
 
-> 更多中文资料见 Lean Prover 中文文档站:[leanprover.cn](https://www.leanprover.cn/)
+## 更新批次
 
-## 如何更新
-
-- **批次标记**:`[stage-1]` = 领域地图打底批;`[stage-2]` = 2026 前沿更新批。后续每次新增,继续往后追加为新的批次(`[stage-3]`、`[stage-4]` ……),作为更新标记。
-- 新论文放进对应分类目录,在该分类下加一行、标注其批次;同步在 `papers.csv` 追加一行。
+- `[stage-1]` = 领域地图打底批。
+- `[stage-2]` = 2026 前沿更新批。
 
 ---
 
