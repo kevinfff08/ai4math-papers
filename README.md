@@ -2,10 +2,6 @@
 
 AI for Mathematics 方向的精选论文库,按主题分类。覆盖:形式定理证明、自动形式化与忠实性、Agent 框架、检索、推理扩展,以及研究级数学与发现。供共享参考与持续更新。
 
-> **批次标记**:`[stage-1]` = 领域地图打底批;`[stage-2]` = 2026 前沿更新批。仅表示论文进入本库的批次,**不含具体日期**。
-
-> **分类口径**:第 4 类只放**训练出来的模型**(prover / 证明修复·优化模型);第 5 类只放**Agent 系统与框架**(围绕通用模型的脚手架)。
-
 **收录**:88 篇 · 9 个分类。完整机器可读索引见 [`papers.csv`](papers.csv)。
 
 ## 分类目录
@@ -19,8 +15,19 @@ AI for Mathematics 方向的精选论文库,按主题分类。覆盖:形式定�
 8. [推理与测试时扩展  Reasoning & Test-time Scaling](#8-08_reasoning_and_test_time_scaling) — 3 篇
 9. [研究级数学与发现  Research-level Math & Discovery](#9-09_research_level_and_discovery) — 17 篇
 
+## 📘 Lean 学习资料 (Learning Resources)
+
+入门 Lean 4 形式化的官方教材,放在 [`lean-learning/`](lean-learning/):
+
+| 资料 | 语言 | 文件 |
+|---|---|---|
+| Theorem Proving in Lean 4(官方教程) | 英文 | [PDF](lean-learning/Theorem-Proving-in-Lean-4.pdf) |
+| 《Lean 4 定理证明》(中文版) | 中文 | [PDF](lean-learning/Lean4-Theorem-Proving-zh.pdf) |
+
 ## 如何更新
-新论文放进对应分类目录,在该分类下加一行并标注批次 `[stage-N]`(只标批次,不写日期);同步在 `papers.csv` 追加一行。
+
+- **批次标记**:`[stage-1]` = 领域地图打底批;`[stage-2]` = 2026 前沿更新批。后续每次新增,继续往后追加为新的批次(`[stage-3]`、`[stage-4]` ……),作为更新标记。
+- 新论文放进对应分类目录,在该分类下加一行、标注其批次;同步在 `papers.csv` 追加一行。
 
 ---
 
