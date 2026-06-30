@@ -17,12 +17,14 @@ AI for Mathematics 方向的精选论文库,按主题分类。覆盖:形式定�
 
 ## 📘 Lean 学习资料 (Learning Resources)
 
-入门 Lean 4 形式化的官方教材,放在 [`lean-learning/`](lean-learning/):
+入门 Lean 4 形式化的在线教材(免费):
 
-| 资料 | 语言 | 文件 |
+| 资料 | 语言 | 链接 |
 |---|---|---|
-| Theorem Proving in Lean 4(官方教程) | 英文 | [PDF](lean-learning/Theorem-Proving-in-Lean-4.pdf) |
-| 《Lean 4 定理证明》(中文版) | 中文 | [PDF](lean-learning/Lean4-Theorem-Proving-zh.pdf) |
+| Theorem Proving in Lean 4(官方教程) | 英文 | [leanprover.github.io](https://leanprover.github.io/theorem_proving_in_lean4/) |
+| Lean 4 定理证明(中文版) | 中文 | [leanprover.cn/tp-lean-zh](https://www.leanprover.cn/tp-lean-zh/) |
+
+> 更多中文资料见 Lean Prover 中文文档站:[leanprover.cn](https://www.leanprover.cn/)
 
 ## 如何更新
 
