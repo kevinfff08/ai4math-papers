@@ -87,3 +87,5 @@
 09_research_level_and_discovery,stage-2,Aria: An Agent for Retrieval and Iterative Auto-Formalization via Dependency Graph,2510.04520,09_research_level_and_discovery/R05_Aria_Conjecture_Formalization.pdf
 09_research_level_and_discovery,stage-2,Learning to Disprove: Formal Counterexample Generation with Large Language Models,2603.19514,09_research_level_and_discovery/R32_Learning_to_Disprove.pdf
 09_research_level_and_discovery,stage-2,Automated Conjecture Resolution with Formal Verification,2604.03789,09_research_level_and_discovery/R33_Automated_Conjecture_Resolution.pdf
+09_research_level_and_discovery,stage-3,"A Proof of the Cycle Double Cover Conjecture (OpenAI, GPT-5.6 Sol Ultra) [新发现补充]",,09_research_level_and_discovery/S3_01_OpenAI_CycleDoubleCover_Proof.pdf
+09_research_level_and_discovery,stage-3,"Prompt Used for ""A Proof of the Cycle Double Cover Conjecture"" (OpenAI) [新发现补充]",,09_research_level_and_discovery/S3_02_OpenAI_CycleDoubleCover_Prompt.pdf

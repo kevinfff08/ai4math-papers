@@ -2,7 +2,7 @@
 
 AI for Mathematics 方向的精选论文库,按主题分类。覆盖:形式定理证明、自动形式化与忠实性、Agent 框架、检索、推理扩展,以及研究级数学与发现。供共享参考与持续更新。
 
-**收录**:88 篇 · 9 个分类。完整机器可读索引见 [`papers.csv`](papers.csv)。
+**收录**:90 篇 · 9 个分类。完整机器可读索引见 [`papers.csv`](papers.csv)。
 
 ## 分类目录
 1. [综述与领域全景  Surveys & Landscape](#1-01_surveys_and_landscape) — 8 篇
@@ -13,7 +13,7 @@ AI for Mathematics 方向的精选论文库,按主题分类。覆盖:形式定�
 6. [自动形式化与忠实性  Autoformalization & Faithfulness](#6-06_autoformalization_and_faithfulness) — 6 篇
 7. [检索与工具  Retrieval & Tools](#7-07_retrieval_and_tools) — 6 篇
 8. [推理与测试时扩展  Reasoning & Test-time Scaling](#8-08_reasoning_and_test_time_scaling) — 3 篇
-9. [研究级数学与发现  Research-level Math & Discovery](#9-09_research_level_and_discovery) — 17 篇
+9. [研究级数学与发现  Research-level Math & Discovery](#9-09_research_level_and_discovery) — 19 篇
 
 ## Lean 学习资料
 
@@ -26,6 +26,7 @@ AI for Mathematics 方向的精选论文库,按主题分类。覆盖:形式定�
 
 - `[stage-1]` = 领域地图打底批。
 - `[stage-2]` = 2026 前沿更新批。
+- `[stage-3]` = 新发现补充。
 
 ---
 
@@ -170,3 +171,5 @@ AI for Mathematics 方向的精选论文库,按主题分类。覆盖:形式定�
 | 15 | Aria: An Agent for Retrieval and Iterative Auto-Formalization via Dependency Graph | `stage-2` | [2510.04520](https://arxiv.org/abs/2510.04520) | [PDF](09_research_level_and_discovery/R05_Aria_Conjecture_Formalization.pdf) |
 | 16 | Learning to Disprove: Formal Counterexample Generation with Large Language Models | `stage-2` | [2603.19514](https://arxiv.org/abs/2603.19514) | [PDF](09_research_level_and_discovery/R32_Learning_to_Disprove.pdf) |
 | 17 | Automated Conjecture Resolution with Formal Verification | `stage-2` | [2604.03789](https://arxiv.org/abs/2604.03789) | [PDF](09_research_level_and_discovery/R33_Automated_Conjecture_Resolution.pdf) |
+| 18 | A Proof of the Cycle Double Cover Conjecture (OpenAI, GPT-5.6 Sol Ultra) | `stage-3` | [OpenAI CDN](https://cdn.openai.com/pdf/04d1d1e4-bc75-476a-97cf-49055cd98d31/cdc_proof.pdf) | [PDF](09_research_level_and_discovery/S3_01_OpenAI_CycleDoubleCover_Proof.pdf) |
+| 19 | Prompt Used for "A Proof of the Cycle Double Cover Conjecture" (OpenAI) | `stage-3` | [OpenAI CDN](https://cdn.openai.com/pdf/04d1d1e4-bc75-476a-97cf-49055cd98d31/cdc_prompt.pdf) | [PDF](09_research_level_and_discovery/S3_02_OpenAI_CycleDoubleCover_Prompt.pdf) |
