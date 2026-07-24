@@ -2,18 +2,18 @@
 
 AI for Mathematics 方向的精选论文库,按主题分类。覆盖:形式定理证明、自动形式化与忠实性、Agent 框架、检索、推理扩展,以及研究级数学与发现。供共享参考与持续更新。
 
-**收录**:90 篇 · 9 个分类。完整机器可读索引见 [`papers.csv`](papers.csv)。
+**收录**:143 篇 · 9 个分类。完整机器可读索引见 [`papers.csv`](papers.csv)。
 
 ## 分类目录
 1. [综述与领域全景  Surveys & Landscape](#1-01_surveys_and_landscape) — 8 篇
 2. [基础与经典  Foundations & Classics](#2-02_foundations_and_classics) — 5 篇
-3. [基准评测  Benchmarks](#3-03_benchmarks) — 16 篇
-4. [训练模型:Prover / 修复 / 优化  Trained Models](#4-04_provers_and_models) — 9 篇
-5. [Agent 系统与框架  Agentic Systems & Frameworks](#5-05_agentic_frameworks_and_systems) — 18 篇
-6. [自动形式化与忠实性  Autoformalization & Faithfulness](#6-06_autoformalization_and_faithfulness) — 6 篇
-7. [检索与工具  Retrieval & Tools](#7-07_retrieval_and_tools) — 6 篇
-8. [推理与测试时扩展  Reasoning & Test-time Scaling](#8-08_reasoning_and_test_time_scaling) — 3 篇
-9. [研究级数学与发现  Research-level Math & Discovery](#9-09_research_level_and_discovery) — 19 篇
+3. [基准评测  Benchmarks](#3-03_benchmarks) — 20 篇
+4. [训练模型:Prover / 修复 / 优化  Trained Models](#4-04_provers_and_models) — 14 篇
+5. [Agent 系统与框架  Agentic Systems & Frameworks](#5-05_agentic_frameworks_and_systems) — 22 篇
+6. [自动形式化与忠实性  Autoformalization & Faithfulness](#6-06_autoformalization_and_faithfulness) — 20 篇
+7. [检索与工具  Retrieval & Tools](#7-07_retrieval_and_tools) — 8 篇
+8. [推理与测试时扩展  Reasoning & Test-time Scaling](#8-08_reasoning_and_test_time_scaling) — 12 篇
+9. [研究级数学与发现  Research-level Math & Discovery](#9-09_research_level_and_discovery) — 34 篇
 
 ## Lean 学习资料
 
@@ -26,7 +26,7 @@ AI for Mathematics 方向的精选论文库,按主题分类。覆盖:形式定�
 
 - `[stage-1]` = 领域地图打底批。
 - `[stage-2]` = 2026 前沿更新批。
-- `[stage-3]` = 新发现补充。
+- `[stage-3]` = 2026-07 第三批:风向重点补充(autoformalization、research-level 数学研究、informal 解题与验证、人机协作与证明优化)+ 新发现追踪。
 
 ---
 
@@ -76,6 +76,10 @@ AI for Mathematics 方向的精选论文库,按主题分类。覆盖:形式定�
 | 14 | MathAtlas: A Benchmark for Autoformalization in the Wild | `stage-2` | [2605.14061](https://arxiv.org/abs/2605.14061) | [PDF](03_benchmarks/R09_MathAtlas.pdf) |
 | 15 | Towards Robust Mathematical Reasoning (IMO-Bench / IMO-ProofBench) | `stage-2` | [2511.01846](https://arxiv.org/abs/2511.01846) | [PDF](03_benchmarks/R10_IMO_Bench_Robust_Reasoning.pdf) |
 | 16 | CombiBench: Benchmarking LLM Capability for Combinatorial Mathematics | `stage-2` | [2505.03171](https://arxiv.org/abs/2505.03171) | [PDF](03_benchmarks/R11_CombiBench.pdf) |
+| 17 | Not All Proofs Are Equal: Evaluating LLM Proof Quality Beyond Correctness (ProofRank) | `stage-3` | [2605.10379](https://arxiv.org/abs/2605.10379) | [PDF](03_benchmarks/S3_38_ProofRank_Not_All_Proofs_Equal.pdf) |
+| 18 | Judging What We Cannot Solve: A Consequence-Based Approach for Oracle-Free Evaluation | `stage-3` | [2602.06291](https://arxiv.org/abs/2602.06291) | [PDF](03_benchmarks/S3_39_Judging_What_We_Cannot_Solve.pdf) |
+| 19 | AdvancedMathBench: A Benchmark Suite for Advanced Mathematical Proof Generation and Verification | `stage-3` | [2607.11849](https://arxiv.org/abs/2607.11849) | [PDF](03_benchmarks/S3_40_AdvancedMathBench.pdf) |
+| 20 | TaoBench: Do Automated Theorem Prover LLMs Generalize Beyond MathLib? | `stage-3` | [2603.12744](https://arxiv.org/abs/2603.12744) | [PDF](03_benchmarks/S3_53_TaoBench_Beyond_Mathlib.pdf) |
 
 <a id="4-04_provers_and_models"></a>
 ## 4. 训练模型:Prover / 修复 / 优化  Trained Models
@@ -91,6 +95,11 @@ AI for Mathematics 方向的精选论文库,按主题分类。覆盖:形式定�
 | 7 | DeepSeekMath-V2: Towards Self-Verifiable Mathematical Reasoning | `stage-2` | [2511.22570](https://arxiv.org/abs/2511.22570) | [PDF](04_provers_and_models/R14_DeepSeekMath_V2.pdf) |
 | 8 | APRIL: Learning to Repair Lean Proofs from Compiler Feedback | `stage-2` | [2602.02990](https://arxiv.org/abs/2602.02990) | [PDF](04_provers_and_models/R36_APRIL_Lean_Proof_Repair.pdf) |
 | 9 | ProofOptimizer: Training Language Models to Simplify Proofs without Human Demonstrations | `stage-2` | [2510.15700](https://arxiv.org/abs/2510.15700) | [PDF](04_provers_and_models/R37_ProofOptimizer.pdf) |
+| 10 | Process-Verified Reinforcement Learning for Theorem Proving via Lean | `stage-3` | [2606.20068](https://arxiv.org/abs/2606.20068) | [PDF](04_provers_and_models/S3_44_Process_Verified_RL_Lean.pdf) |
+| 11 | LongCat-Flash-Prover: Advancing Native Formal Reasoning via Agentic Tool-Integrated Reinforcement Learning | `stage-3` | [2603.21065](https://arxiv.org/abs/2603.21065) | [PDF](04_provers_and_models/S3_51_LongCat_Flash_Prover.pdf) |
+| 12 | Pythagoras-Prover: Advancing Efficient Formal Proving via Augmented Lean Formalisation | `stage-3` | [2606.12594](https://arxiv.org/abs/2606.12594) | [PDF](04_provers_and_models/S3_52_Pythagoras_Prover_ALF.pdf) |
+| 13 | Goedel-Code-Prover: Hierarchical Proof Search for Open State-of-the-Art Code Verification | `stage-3` | [2603.19329](https://arxiv.org/abs/2603.19329) | [PDF](04_provers_and_models/S3_54_Goedel_Code_Prover.pdf) |
+| 14 | Leanstral 1.5 Technical Report | `stage-3` | [GitHub](https://github.com/mistralai/LeanstralSafeVerify) | [PDF](04_provers_and_models/S3_55_Leanstral_1.5_Tech_Report.pdf) |
 
 <a id="5-05_agentic_frameworks_and_systems"></a>
 ## 5. Agent 系统与框架  Agentic Systems & Frameworks
@@ -115,18 +124,36 @@ AI for Mathematics 方向的精选论文库,按主题分类。覆盖:形式定�
 | 16 | LeanAgent: Lifelong Learning for Formal Theorem Proving | `stage-2` | [2410.06209](https://arxiv.org/abs/2410.06209) | [PDF](05_agentic_frameworks_and_systems/R34_LeanAgent.pdf) |
 | 17 | DreamProver: Evolving Transferable Lemma Libraries via a Wake-Sleep Theorem-Proving Agent | `stage-2` | [2604.26311](https://arxiv.org/abs/2604.26311) | [PDF](05_agentic_frameworks_and_systems/R35_DreamProver.pdf) |
 | 18 | Lean Refactor: Multi-Objective Controllable Proof Optimization via Agentic Strategy Search | `stage-2` | [2605.20244](https://arxiv.org/abs/2605.20244) | [PDF](05_agentic_frameworks_and_systems/R38_Lean_Refactor.pdf) |
+| 19 | TheoremForge: Scaling up Formal Data Synthesis with Low-Budget Agentic Workflow | `stage-3` | [2601.17332](https://arxiv.org/abs/2601.17332) | [PDF](05_agentic_frameworks_and_systems/S3_45_TheoremForge_LowBudget_Data_Synthesis.pdf) |
+| 20 | VERITAS: Verifier-Guided Proof Search for Zero-Shot Formal Theorem Proving | `stage-3` | [2606.19399](https://arxiv.org/abs/2606.19399) | [PDF](05_agentic_frameworks_and_systems/S3_46_VERITAS_Verifier_Guided_Search.pdf) |
+| 21 | Optimizing the Cost-Quality Tradeoff of Agentic Theorem Provers in Lean | `stage-3` | [2606.04883](https://arxiv.org/abs/2606.04883) | [PDF](05_agentic_frameworks_and_systems/S3_47_Cost_Quality_Tradeoff_Agentic_Provers.pdf) |
+| 22 | Agentic Proving for Program Verification | `stage-3` | [2605.23772](https://arxiv.org/abs/2605.23772) | [PDF](05_agentic_frameworks_and_systems/S3_48_Agentic_Proving_Program_Verification.pdf) |
 
 <a id="6-06_autoformalization_and_faithfulness"></a>
 ## 6. 自动形式化与忠实性  Autoformalization & Faithfulness
 
 | # | 论文 | 批次 | arXiv | 文件 |
-|---|------|------|-------|------|
+|---|------|-------|-------|------|
 | 1 | LeanMarathon: Toward Reliable AI Co-Mathematicians through Long-Horizon Lean Autoformalization | `stage-2` | [2606.05400](https://arxiv.org/abs/2606.05400) | [PDF](06_autoformalization_and_faithfulness/R22_LeanMarathon.pdf) |
 | 2 | ReForm: Reflective Autoformalization with Prospective Bounded Sequence Optimization | `stage-2` | [2510.24592](https://arxiv.org/abs/2510.24592) | [PDF](06_autoformalization_and_faithfulness/R23_ReForm.pdf) |
 | 3 | ProofFlow: A Dependency Graph Approach to Faithful Proof Autoformalization | `stage-2` | [2510.15981](https://arxiv.org/abs/2510.15981) | [PDF](06_autoformalization_and_faithfulness/R24_ProofFlow.pdf) |
 | 4 | Do LLMs Game Formalization? Evaluating Faithfulness in Logical Reasoning | `stage-2` | [2604.19459](https://arxiv.org/abs/2604.19459) | [PDF](06_autoformalization_and_faithfulness/R25_Do_LLMs_Game_Formalization.pdf) |
 | 5 | 130k Lines of Formal Topology in Two Weeks: Simple and Cheap Autoformalization for Everyone? | `stage-2` | [2601.03298](https://arxiv.org/abs/2601.03298) | [PDF](06_autoformalization_and_faithfulness/R26_130k_Formal_Topology_Two_Weeks.pdf) |
 | 6 | Evaluating the Robustness of Proof Autoformalization in Lean 4 | `stage-2` | [2606.14867](https://arxiv.org/abs/2606.14867) | [PDF](06_autoformalization_and_faithfulness/R39_Robustness_Proof_Autoformalization.pdf) |
+| 7 | Theory-Level Autoformalization: From Isolated Statements to Unified Formal Knowledge Bases | `stage-3` | [2607.13292](https://arxiv.org/abs/2607.13292) | [PDF](06_autoformalization_and_faithfulness/S3_03_Theory_Level_Autoformalization.pdf) |
+| 8 | Formalizing Mathematics at Scale | `stage-3` | [2605.29955](https://arxiv.org/abs/2605.29955) | [PDF](06_autoformalization_and_faithfulness/S3_04_Formalizing_Mathematics_at_Scale_Meta.pdf) |
+| 9 | FormalRx: Rectify and eXamine Semantic Failures in Autoformalization | `stage-3` | [2607.04655](https://arxiv.org/abs/2607.04655) | [PDF](06_autoformalization_and_faithfulness/S3_05_FormalRx_Semantic_Failures.pdf) |
+| 10 | Faults in Our Formal Benchmarking: Dataset Defects and Evaluation Failures in Lean Theorem Proving | `stage-3` | [2606.29493](https://arxiv.org/abs/2606.29493) | [PDF](06_autoformalization_and_faithfulness/S3_06_Faults_in_Formal_Benchmarking.pdf) |
+| 11 | Beyond Compilation: Evaluating Faithful Natural-Language-to-Lean Statement Formalization | `stage-3` | [2606.31002](https://arxiv.org/abs/2606.31002) | [PDF](06_autoformalization_and_faithfulness/S3_07_Beyond_Compilation_Faithful_Statement_Formalization.pdf) |
+| 12 | Faithful Autoformalization via Roundtrip Verification and Repair | `stage-3` | [2604.25031](https://arxiv.org/abs/2604.25031) | [PDF](06_autoformalization_and_faithfulness/S3_08_Faithful_Autoformalization_Roundtrip.pdf) |
+| 13 | ProofBridge: Auto-Formalization of Natural Language Proofs in Lean via Joint Embeddings | `stage-3` | [2510.15681](https://arxiv.org/abs/2510.15681) | [PDF](06_autoformalization_and_faithfulness/S3_09_ProofBridge_Joint_Embeddings.pdf) |
+| 14 | CriticLean: Critic-Guided Reinforcement Learning for Mathematical Formalization | `stage-3` | [2507.06181](https://arxiv.org/abs/2507.06181) | [PDF](06_autoformalization_and_faithfulness/S3_10_CriticLean_Critic_Guided_RL.pdf) |
+| 15 | Divide and Abstract: Autoformalization via Decomposition and Abstraction Learning | `stage-3` | [OpenReview](https://openreview.net/forum?id=NjgaeXNit3) | [PDF](06_autoformalization_and_faithfulness/S3_11_Divide_and_Abstract_ICLR2026.pdf) |
+| 16 | Verifiable Auto-Formalization of Mathematics Using a Relaxed Natural Formal Language | `stage-3` | [2606.24443](https://arxiv.org/abs/2606.24443) | [PDF](06_autoformalization_and_faithfulness/S3_12_Relaxed_Natural_Formal_Language.pdf) |
+| 17 | Sorries Are Not the Hard Part: An Expert-Review Case Study of a Semi-Autonomous Formalization | `stage-3` | [2606.13925](https://arxiv.org/abs/2606.13925) | [PDF](06_autoformalization_and_faithfulness/S3_13_Sorries_Are_Not_the_Hard_Part.pdf) |
+| 18 | LeanArchitect: Automating Blueprint Generation for Humans and AI | `stage-3` | [2601.22554](https://arxiv.org/abs/2601.22554) | [PDF](06_autoformalization_and_faithfulness/S3_14_LeanArchitect_Blueprints.pdf) |
+| 19 | Multi-agent Autoformalization of Tensor Network Theory | `stage-3` | [2607.07857](https://arxiv.org/abs/2607.07857) | [PDF](06_autoformalization_and_faithfulness/S3_15_Multiagent_Autoformalization_Tensor_Networks.pdf) |
+| 20 | Visored: A Controlled-Natural-Language Prover for LLM-Generated Mathematics | `stage-3` | [2606.17581](https://arxiv.org/abs/2606.17581) | [PDF](06_autoformalization_and_faithfulness/S3_42_Visored_CNL_Prover.pdf) |
 
 <a id="7-07_retrieval_and_tools"></a>
 ## 7. 检索与工具  Retrieval & Tools
@@ -139,6 +166,8 @@ AI for Mathematics 方向的精选论文库,按主题分类。覆盖:形式定�
 | 4 | LeanSearch V2: Semantic Search Engine for Lean / Mathlib | `stage-1` | — | [PDF](07_retrieval_and_tools/44_LeanSearch_V2.pdf) |
 | 5 | Lean Finder: Semantic Search for Mathlib That Understands User Intents | `stage-2` | [2510.15940](https://arxiv.org/abs/2510.15940) | [PDF](07_retrieval_and_tools/R27_Lean_Finder.pdf) |
 | 6 | Combining Textual and Structural Information for Premise Selection in Lean | `stage-2` | [2510.23637](https://arxiv.org/abs/2510.23637) | [PDF](07_retrieval_and_tools/R28_Premise_Selection_Textual_Structural.pdf) |
+| 7 | Tao's Equational Proof Challenge Accepted (Krympa proof minimization) | `stage-3` | [2605.21200](https://arxiv.org/abs/2605.21200) | [PDF](07_retrieval_and_tools/S3_49_Krympa_Proof_Minimization_IJCAR.pdf) |
+| 8 | Lean Atlas: An Integrated Proof Environment for Scalable Human-AI Collaborative Formalization | `stage-3` | [2604.16347](https://arxiv.org/abs/2604.16347) | [PDF](07_retrieval_and_tools/S3_50_Lean_Atlas_HumanAI_Environment.pdf) |
 
 <a id="8-08_reasoning_and_test_time_scaling"></a>
 ## 8. 推理与测试时扩展  Reasoning & Test-time Scaling
@@ -148,6 +177,15 @@ AI for Mathematics 方向的精选论文库,按主题分类。覆盖:形式定�
 | 1 | PRISM: Pushing the Frontier of Deep Think via Process Reward Model-Guided Inference | `stage-2` | [2603.02479](https://arxiv.org/abs/2603.02479) | [PDF](08_reasoning_and_test_time_scaling/R29_PRISM_Deep_Think.pdf) |
 | 2 | Escaping the Cognitive Well: Efficient Competition Math with Off-the-Shelf Models | `stage-2` | [2602.16793](https://arxiv.org/abs/2602.16793) | [PDF](08_reasoning_and_test_time_scaling/R30_Escaping_Cognitive_Well.pdf) |
 | 3 | Understanding and Steering the Cognitive Behaviors of Reasoning Models at Test-Time | `stage-2` | [2512.24574](https://arxiv.org/abs/2512.24574) | [PDF](08_reasoning_and_test_time_scaling/R31_Steering_Cognitive_Behaviors_Reasoning.pdf) |
+| 4 | Achieving Gold-Medal-Level Olympiad Reasoning via Simple and Unified Scaling | `stage-3` | [2605.13301](https://arxiv.org/abs/2605.13301) | [PDF](08_reasoning_and_test_time_scaling/S3_31_Gold_Medal_Unified_Scaling.pdf) |
+| 5 | Nemotron-Cascade 2: Post-Training LLMs with Cascade RL and Multi-Domain On-Policy Distillation | `stage-3` | [2603.19220](https://arxiv.org/abs/2603.19220) | [PDF](08_reasoning_and_test_time_scaling/S3_32_Nemotron_Cascade2.pdf) |
+| 6 | MaxProof: Scaling Mathematical Proof with Generative-Verifier RL and Population-Level Test-Time Search | `stage-3` | [2606.13473](https://arxiv.org/abs/2606.13473) | [PDF](08_reasoning_and_test_time_scaling/S3_33_MaxProof_Generative_Verifier_RL.pdf) |
+| 7 | Understanding Performance Gap Between Parallel and Sequential Sampling in Large Reasoning Models | `stage-3` | [2604.05868](https://arxiv.org/abs/2604.05868) | [PDF](08_reasoning_and_test_time_scaling/S3_34_Parallel_vs_Sequential_Sampling_GDM.pdf) |
+| 8 | Scaling Generative Verifiers For Natural Language Mathematical Proof Verification And Selection | `stage-3` | [2511.13027](https://arxiv.org/abs/2511.13027) | [PDF](08_reasoning_and_test_time_scaling/S3_35_Scaling_Generative_Verifiers_NL_Proofs.pdf) |
+| 9 | Learning to Self-Verify Makes Language Models Better Reasoners | `stage-3` | [2602.07594](https://arxiv.org/abs/2602.07594) | [PDF](08_reasoning_and_test_time_scaling/S3_36_Learning_to_Self_Verify.pdf) |
+| 10 | Do We Need Frontier Models to Verify Mathematical Proofs? | `stage-3` | [2604.02450](https://arxiv.org/abs/2604.02450) | [PDF](08_reasoning_and_test_time_scaling/S3_37_Do_We_Need_Frontier_Models_to_Verify.pdf) |
+| 11 | Pseudo-Formalization for Automatic Proof Verification | `stage-3` | [2605.20531](https://arxiv.org/abs/2605.20531) | [PDF](08_reasoning_and_test_time_scaling/S3_41_Pseudo_Formalization_Proof_Verification.pdf) |
+| 12 | Pushing the Boundaries of Natural Reasoning: Interleaved Bonus from Formal-Logic Verification | `stage-3` | [2601.22642](https://arxiv.org/abs/2601.22642) | [PDF](08_reasoning_and_test_time_scaling/S3_43_Interleaved_Formal_Logic_Verification.pdf) |
 
 <a id="9-09_research_level_and_discovery"></a>
 ## 9. 研究级数学与发现  Research-level Math & Discovery
@@ -173,3 +211,18 @@ AI for Mathematics 方向的精选论文库,按主题分类。覆盖:形式定�
 | 17 | Automated Conjecture Resolution with Formal Verification | `stage-2` | [2604.03789](https://arxiv.org/abs/2604.03789) | [PDF](09_research_level_and_discovery/R33_Automated_Conjecture_Resolution.pdf) |
 | 18 | A Proof of the Cycle Double Cover Conjecture (OpenAI, GPT-5.6 Sol Ultra) | `stage-3` | [OpenAI CDN](https://cdn.openai.com/pdf/04d1d1e4-bc75-476a-97cf-49055cd98d31/cdc_proof.pdf) | [PDF](09_research_level_and_discovery/S3_01_OpenAI_CycleDoubleCover_Proof.pdf) |
 | 19 | Prompt Used for "A Proof of the Cycle Double Cover Conjecture" (OpenAI) | `stage-3` | [OpenAI CDN](https://cdn.openai.com/pdf/04d1d1e4-bc75-476a-97cf-49055cd98d31/cdc_prompt.pdf) | [PDF](09_research_level_and_discovery/S3_02_OpenAI_CycleDoubleCover_Prompt.pdf) |
+| 20 | From Solvers to Research: Large Language Model-Driven Formal Mathematics at the Research Frontier | `stage-3` | [2607.07779](https://arxiv.org/abs/2607.07779) | [PDF](09_research_level_and_discovery/S3_16_From_Solvers_to_Research.pdf) |
+| 21 | From Meta Idea to Advanced Mathematical Discovery: Human-AI Co-Discovery of Sign-Embedding Quantum Algorithms | `stage-3` | [2606.24899](https://arxiv.org/abs/2606.24899) | [PDF](09_research_level_and_discovery/S3_17_Sign_Embedding_Human_AI_CoDiscovery.pdf) |
+| 22 | MechMath Agent Team: LLM Driven Agents for Mathematical Research | `stage-3` | [2607.04394](https://arxiv.org/abs/2607.04394) | [PDF](09_research_level_and_discovery/S3_18_MechMath_Agent_Team.pdf) |
+| 23 | QED: An Open-Source Multi-Agent System for Generating Mathematical Proofs on Open Problems | `stage-3` | [2604.24021](https://arxiv.org/abs/2604.24021) | [PDF](09_research_level_and_discovery/S3_19_QED_MultiAgent_Open_Problems.pdf) |
+| 24 | HorizonMath: Measuring AI Progress Toward Mathematical Discovery with Automatic Verification | `stage-3` | [2603.15617](https://arxiv.org/abs/2603.15617) | [PDF](09_research_level_and_discovery/S3_20_HorizonMath.pdf) |
+| 25 | Soohak: A Mathematician-Curated Benchmark for Evaluating Research-level Math Capabilities | `stage-3` | [2605.09063](https://arxiv.org/abs/2605.09063) | [PDF](09_research_level_and_discovery/S3_21_Soohak_Research_Benchmark.pdf) |
+| 26 | Progress in Formalizing Sphere Packing in Dimension 8 | `stage-3` | [2604.23468](https://arxiv.org/abs/2604.23468) | [PDF](09_research_level_and_discovery/S3_22_Sphere_Packing_Dimension8_Formalization.pdf) |
+| 27 | Beyond the Library: An Agentic Framework for Autoformalizing Research Mathematics | `stage-3` | [2606.31134](https://arxiv.org/abs/2606.31134) | [PDF](09_research_level_and_discovery/S3_23_Beyond_the_Library_Research_Autoformalization.pdf) |
+| 28 | Doubly Saturated Ramsey Graphs: A Case Study in Computer-Assisted Mathematical Discovery | `stage-3` | [2604.21187](https://arxiv.org/abs/2604.21187) | [PDF](09_research_level_and_discovery/S3_24_Doubly_Saturated_Ramsey_Graphs.pdf) |
+| 29 | An automated proof that R(B_8,B_10)=37 | `stage-3` | [2606.05629](https://arxiv.org/abs/2606.05629) | [PDF](09_research_level_and_discovery/S3_25_Automated_Proof_R_B8_B10_37.pdf) |
+| 30 | ResearchMath-14K: Scaling Research-Level Mathematics via Agents | `stage-3` | [2605.28003](https://arxiv.org/abs/2605.28003) | [PDF](09_research_level_and_discovery/S3_26_ResearchMath_14K.pdf) |
+| 31 | The AI Research Assistant: Promise, Peril, and a Proof of Concept | `stage-3` | [2602.22842](https://arxiv.org/abs/2602.22842) | [PDF](09_research_level_and_discovery/S3_27_AI_Research_Assistant_Proof_of_Concept.pdf) |
+| 32 | Early Evidence of Vibe-Proving with Consumer LLMs: A Case Study on Spectral Region Characterization | `stage-3` | [2602.18918](https://arxiv.org/abs/2602.18918) | [PDF](09_research_level_and_discovery/S3_28_Vibe_Proving_Case_Study.pdf) |
+| 33 | Self-Supervised Theorem Discovery in a Formal Axiomatic System | `stage-3` | [2606.28747](https://arxiv.org/abs/2606.28747) | [PDF](09_research_level_and_discovery/S3_29_Self_Supervised_Theorem_Discovery.pdf) |
+| 34 | Evaluating SageMath-Augmented LLM Agents for Computational and Experimental Mathematics | `stage-3` | [2607.06820](https://arxiv.org/abs/2607.06820) | [PDF](09_research_level_and_discovery/S3_30_SageMath_Augmented_Agents.pdf) |
