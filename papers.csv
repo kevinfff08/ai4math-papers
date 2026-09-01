@@ -142,3 +142,42 @@
 05_agentic_frameworks_and_systems,stage-3,Agentic Proving for Program Verification,2605.23772,05_agentic_frameworks_and_systems/S3_48_Agentic_Proving_Program_Verification.pdf
 07_retrieval_and_tools,stage-3,Tao's Equational Proof Challenge Accepted (Krympa proof minimization),2605.21200,07_retrieval_and_tools/S3_49_Krympa_Proof_Minimization_IJCAR.pdf
 07_retrieval_and_tools,stage-3,Lean Atlas: An Integrated Proof Environment for Scalable Human-AI Collaborative Formalization,2604.16347,07_retrieval_and_tools/S3_50_Lean_Atlas_HumanAI_Environment.pdf
+07_retrieval_and_tools,stage-4,grind: An SMT-Inspired Tactic for Lean 4 (System Description),,07_retrieval_and_tools/S4_01_grind_SMT_Tactic_Lean4.pdf
+07_retrieval_and_tools,stage-4,Premise Selection for a Lean Hammer (LeanHammer),2506.07477,07_retrieval_and_tools/S4_02_LeanHammer_Premise_Selection.pdf
+05_agentic_frameworks_and_systems,stage-4,Why Agentic Theorem Prover Works: A Statistical Provability Theory,2602.10538,05_agentic_frameworks_and_systems/S4_03_Why_Agentic_Prover_Works_Theory.pdf
+04_provers_and_models,stage-4,A Theoretical Framework for Self-Play Theorem Proving Algorithms,2606.01861,04_provers_and_models/S4_04_SelfPlay_TP_Theory.pdf
+03_benchmarks,stage-4,What are the Right Symmetries for Formal Theorem Proving?,2605.22257,03_benchmarks/S4_05_Right_Symmetries_Formal_TP.pdf
+07_retrieval_and_tools,stage-4,Keep the Proof State Live: Snapshotting for Efficient Tactic Search in Lean 4,2605.25556,07_retrieval_and_tools/S4_06_Proof_State_Snapshotting.pdf
+04_provers_and_models,stage-4,Editable Proof Sketch for Automated Theorem Proving (SketchRefine),,
+04_provers_and_models,stage-4,Reward-Oracle MCTS: Sample-Efficient Search and Kernel-Level Proof Auditing,2608.28639,04_provers_and_models/S4_08_Reward_Oracle_MCTS_Kernel_Audit.pdf
+04_provers_and_models,stage-4,Distilling LLM Feedback for Lean Theorem Proving,2605.30861,04_provers_and_models/S4_09_Distilling_LLM_Feedback_Lean.pdf
+04_provers_and_models,stage-4,GAR: Generative Adversarial Reinforcement Learning for Formal Theorem Proving,2510.11769,04_provers_and_models/S4_10_GAR_Adversarial_RL.pdf
+04_provers_and_models,stage-4,OptProver: Bridging Olympiad and Optimization through Continual Training,2604.23712,04_provers_and_models/S4_11_OptProver_Continual_Training.pdf
+04_provers_and_models,stage-4,Diffusion-Proof: Recipe for Formal Theorem Proving Beyond Auto-Regressive Generation,2606.19315,04_provers_and_models/S4_12_Diffusion_Proof.pdf
+04_provers_and_models,stage-4,EvolProver: Evolving Formalized Problems via Symmetry and Difficulty,2510.00732,04_provers_and_models/S4_13_EvolProver_Problem_Evolution.pdf
+04_provers_and_models,stage-4,Mathesis: Towards Formal Theorem Proving from Natural Languages,2506.07047,04_provers_and_models/S4_14_Mathesis_NL_to_Proof_Pipeline.pdf
+03_benchmarks,stage-4,"MathAdv: What Theorem Provers Know, Reason, Formalize, and Generalize",2608.25449,03_benchmarks/S4_15_MathAdv_Capability_Decomposition.pdf
+03_benchmarks,stage-4,FormalML: Formal Subgoal Completion in Machine Learning Theory,2510.02335,03_benchmarks/S4_16_FormalML_Subgoal_Completion.pdf
+03_benchmarks,stage-4,Lean4PHYS: Comprehensive Reasoning Framework for College-level Physics in Lean4,2510.26094,03_benchmarks/S4_17_Lean4PHYS_Physics_Library_Benchmark.pdf
+06_autoformalization_and_faithfulness,stage-4,"Decompose, Structure, and Repair: Autoformalization via Operator Trees (DSR)",2604.19000,06_autoformalization_and_faithfulness/S4_18_DSR_Operator_Trees.pdf
+06_autoformalization_and_faithfulness,stage-4,"DRIFT: Decompose, Retrieve, Illustrate, then Formalize Theorems",2510.10815,06_autoformalization_and_faithfulness/S4_19_DRIFT_Decompose_Retrieve_Formalize.pdf
+06_autoformalization_and_faithfulness,stage-4,CRAMF: Automated Formalization via Conceptual Retrieval-Augmented LLMs,2508.06931,06_autoformalization_and_faithfulness/S4_20_CRAMF_Conceptual_Retrieval.pdf
+06_autoformalization_and_faithfulness,stage-4,LoC-Decomp: LLM Autoformalization via Logical Concept Decomposition and Iterative Feedback Correction,,
+06_autoformalization_and_faithfulness,stage-4,StepFun-Formalizer: Unlocking Autoformalization Potential through Knowledge-Reasoning Fusion,2508.04440,06_autoformalization_and_faithfulness/S4_22_StepFun_Formalizer.pdf
+06_autoformalization_and_faithfulness,stage-4,SITA: A Framework for Structure-to-Instance Theorem Autoformalization,2511.10356,06_autoformalization_and_faithfulness/S4_23_SITA_Structure_to_Instance.pdf
+06_autoformalization_and_faithfulness,stage-4,M2F: Automated Formalization of Mathematical Literature at Scale,2602.17016,06_autoformalization_and_faithfulness/S4_24_M2F_Literature_Formalization_Scale.pdf
+06_autoformalization_and_faithfulness,stage-4,SHADOWBENCH: Toward Reliable Automatic Evaluation of Semantic Alignment in Autoformalization,2608.29270,06_autoformalization_and_faithfulness/S4_25_ShadowBench_Semantic_Alignment.pdf
+08_reasoning_and_test_time_scaling,stage-4,Reliable Fine-Grained Evaluation of Natural Language Math Proofs (ProofBench/ProofGrader),2510.13888,08_reasoning_and_test_time_scaling/S4_26_ProofBench_ProofGrader.pdf
+03_benchmarks,stage-4,The Open Proof Corpus: A Large-Scale Study of LLM-Generated Mathematical Proofs,2506.21621,03_benchmarks/S4_27_Open_Proof_Corpus.pdf
+08_reasoning_and_test_time_scaling,stage-4,Pessimistic Verification for Open Ended Math Questions,2511.21522,08_reasoning_and_test_time_scaling/S4_28_Pessimistic_Verification.pdf
+08_reasoning_and_test_time_scaling,stage-4,When to Trust the Cheap Check: Weak and Strong Verification for Reasoning,2602.17633,08_reasoning_and_test_time_scaling/S4_29_Weak_Strong_Verification_Routing.pdf
+08_reasoning_and_test_time_scaling,stage-4,FaithSieve: Fine-Grained Evaluation of Math Proofs with Faithful Formal Evidence,2608.26310,08_reasoning_and_test_time_scaling/S4_30_FaithSieve_Formal_Evidence_Grading.pdf
+05_agentic_frameworks_and_systems,stage-4,Discover and Prove: An Open-source Agentic Framework for Hard Mode ATP in Lean 4,2604.15839,05_agentic_frameworks_and_systems/S4_31_DAP_Hard_Mode_Lean4.pdf
+05_agentic_frameworks_and_systems,stage-4,OpenProver: Agentic and Interactive Theorem Proving with Lean 4,2607.09217,05_agentic_frameworks_and_systems/S4_32_OpenProver_Interactive_Agentic.pdf
+09_research_level_and_discovery,stage-4,The Station: Autonomous Mathematical Discovery in an Open-World Multi-Agent Environment,2608.23691,09_research_level_and_discovery/S4_33_Station_OpenWorld_MultiAgent.pdf
+09_research_level_and_discovery,stage-4,Bolzano: Case Studies in LLM-Assisted Mathematical Research,2604.16989,09_research_level_and_discovery/S4_34_Bolzano_LLM_Assisted_Research.pdf
+06_autoformalization_and_faithfulness,stage-4,Automatic Textbook Formalization,2604.03071,06_autoformalization_and_faithfulness/S4_35_Automatic_Textbook_Formalization_Meta.pdf
+05_agentic_frameworks_and_systems,stage-4,Prover Agent: An Agent-Based Framework for Formal Mathematical Proofs,2506.19923,05_agentic_frameworks_and_systems/S4_36_Prover_Agent_Lemma_Generation.pdf
+04_provers_and_models,stage-4,ImProver 2: Iteratively Self-Improving LMs for Neurosymbolic Proof Optimization,2605.22885,04_provers_and_models/S4_37_ImProver2_Proof_Optimization.pdf
+09_research_level_and_discovery,stage-4,ShinkaEvolve: Towards Open-Ended and Sample-Efficient Program Evolution,2509.19349,09_research_level_and_discovery/S4_38_ShinkaEvolve_Program_Evolution.pdf
+03_benchmarks,stage-4,FormalTCS: Benchmarking End-to-End Frontier Formal TCS Research,2608.20153,03_benchmarks/S4_39_FormalTCS_Benchmark.pdf
