@@ -27,7 +27,7 @@ AI for Mathematics 方向的精选论文库,按主题分类。覆盖:形式定�
 - `[stage-1]` = 领域地图打底批。
 - `[stage-2]` = 2026 前沿更新批。
 - `[stage-3]` = 2026-07 第三批:风向重点补充(autoformalization、research-level 数学研究、informal 解题与验证、人机协作与证明优化)+ 新发现追踪。
-- `[stage-4]` = 2026-09 第四批:全 Lean / 全 2026 严选(顶会录用为主 + 硬组 preprint);工具与理论基座、prover 训练与搜索、失败分析、autoformalization、证明验证、agent 系统、证明优化与发现。两条目(SketchRefine、LoC-Decomp)camera-ready 未公开,暂为 OpenReview 外链。
+- `[stage-4]` = 2026-09 第四批:全 Lean / 全 2026 严选(顶会录用为主 + 硬组 preprint);工具与理论基座、prover 训练与搜索、失败分析、autoformalization、证明验证、agent 系统、证明优化与发现。39 篇 PDF 全部入库(SketchRefine、LoC-Decomp 由 camera-ready 人工补齐)。
 
 ---
 
@@ -108,7 +108,7 @@ AI for Mathematics 方向的精选论文库,按主题分类。覆盖:形式定�
 | 13 | Goedel-Code-Prover: Hierarchical Proof Search for Open State-of-the-Art Code Verification | `stage-3` | [2603.19329](https://arxiv.org/abs/2603.19329) | [PDF](04_provers_and_models/S3_54_Goedel_Code_Prover.pdf) |
 | 14 | Leanstral 1.5 Technical Report | `stage-3` | [GitHub](https://github.com/mistralai/LeanstralSafeVerify) | [PDF](04_provers_and_models/S3_55_Leanstral_1.5_Tech_Report.pdf) |
 | 15 | A Theoretical Framework for Self-Play Theorem Proving Algorithms | `stage-4` | [2606.01861](https://arxiv.org/abs/2606.01861) | [PDF](04_provers_and_models/S4_04_SelfPlay_TP_Theory.pdf) |
-| 16 | Editable Proof Sketch for Automated Theorem Proving (SketchRefine) | `stage-4` | [OpenReview](https://openreview.net/forum?id=mI3K0e1KsN) | 外链(camera-ready 未公开) |
+| 16 | Editable Proof Sketch for Automated Theorem Proving (SketchRefine) | `stage-4` | [OpenReview](https://openreview.net/forum?id=mI3K0e1KsN) | [PDF](04_provers_and_models/S4_07_EditableSketch_SketchRefine.pdf) |
 | 17 | Reward-Oracle MCTS: Sample-Efficient Search and Kernel-Level Proof Auditing | `stage-4` | [2608.28639](https://arxiv.org/abs/2608.28639) | [PDF](04_provers_and_models/S4_08_Reward_Oracle_MCTS_Kernel_Audit.pdf) |
 | 18 | Distilling LLM Feedback for Lean Theorem Proving | `stage-4` | [2605.30861](https://arxiv.org/abs/2605.30861) | [PDF](04_provers_and_models/S4_09_Distilling_LLM_Feedback_Lean.pdf) |
 | 19 | GAR: Generative Adversarial Reinforcement Learning for Formal Theorem Proving | `stage-4` | [2510.11769](https://arxiv.org/abs/2510.11769) | [PDF](04_provers_and_models/S4_10_GAR_Adversarial_RL.pdf) |
@@ -178,7 +178,7 @@ AI for Mathematics 方向的精选论文库,按主题分类。覆盖:形式定�
 | 21 | Decompose, Structure, and Repair: Autoformalization via Operator Trees (DSR) | `stage-4` | [2604.19000](https://arxiv.org/abs/2604.19000) | [PDF](06_autoformalization_and_faithfulness/S4_18_DSR_Operator_Trees.pdf) |
 | 22 | DRIFT: Decompose, Retrieve, Illustrate, then Formalize Theorems | `stage-4` | [2510.10815](https://arxiv.org/abs/2510.10815) | [PDF](06_autoformalization_and_faithfulness/S4_19_DRIFT_Decompose_Retrieve_Formalize.pdf) |
 | 23 | CRAMF: Automated Formalization via Conceptual Retrieval-Augmented LLMs | `stage-4` | [2508.06931](https://arxiv.org/abs/2508.06931) | [PDF](06_autoformalization_and_faithfulness/S4_20_CRAMF_Conceptual_Retrieval.pdf) |
-| 24 | LoC-Decomp: Autoformalization via Logical Concept Decomposition and Iterative Feedback Correction | `stage-4` | [OpenReview](https://openreview.net/forum?id=0KFQ4F9YEH) | 外链(camera-ready 未公开) |
+| 24 | LoC-Decomp: Autoformalization via Logical Concept Decomposition and Iterative Feedback Correction | `stage-4` | [OpenReview](https://openreview.net/forum?id=0KFQ4F9YEH) | [PDF](06_autoformalization_and_faithfulness/S4_21_LoC_Decomp_Concept_Decomposition.pdf) |
 | 25 | StepFun-Formalizer: Knowledge-Reasoning Fusion | `stage-4` | [2508.04440](https://arxiv.org/abs/2508.04440) | [PDF](06_autoformalization_and_faithfulness/S4_22_StepFun_Formalizer.pdf) |
 | 26 | SITA: A Framework for Structure-to-Instance Theorem Autoformalization | `stage-4` | [2511.10356](https://arxiv.org/abs/2511.10356) | [PDF](06_autoformalization_and_faithfulness/S4_23_SITA_Structure_to_Instance.pdf) |
 | 27 | M2F: Automated Formalization of Mathematical Literature at Scale | `stage-4` | [2602.17016](https://arxiv.org/abs/2602.17016) | [PDF](06_autoformalization_and_faithfulness/S4_24_M2F_Literature_Formalization_Scale.pdf) |

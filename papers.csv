@@ -148,7 +148,7 @@
 04_provers_and_models,stage-4,A Theoretical Framework for Self-Play Theorem Proving Algorithms,2606.01861,04_provers_and_models/S4_04_SelfPlay_TP_Theory.pdf
 03_benchmarks,stage-4,What are the Right Symmetries for Formal Theorem Proving?,2605.22257,03_benchmarks/S4_05_Right_Symmetries_Formal_TP.pdf
 07_retrieval_and_tools,stage-4,Keep the Proof State Live: Snapshotting for Efficient Tactic Search in Lean 4,2605.25556,07_retrieval_and_tools/S4_06_Proof_State_Snapshotting.pdf
-04_provers_and_models,stage-4,Editable Proof Sketch for Automated Theorem Proving (SketchRefine),,
+04_provers_and_models,stage-4,Editable Proof Sketch for Automated Theorem Proving (SketchRefine),,04_provers_and_models/S4_07_EditableSketch_SketchRefine.pdf
 04_provers_and_models,stage-4,Reward-Oracle MCTS: Sample-Efficient Search and Kernel-Level Proof Auditing,2608.28639,04_provers_and_models/S4_08_Reward_Oracle_MCTS_Kernel_Audit.pdf
 04_provers_and_models,stage-4,Distilling LLM Feedback for Lean Theorem Proving,2605.30861,04_provers_and_models/S4_09_Distilling_LLM_Feedback_Lean.pdf
 04_provers_and_models,stage-4,GAR: Generative Adversarial Reinforcement Learning for Formal Theorem Proving,2510.11769,04_provers_and_models/S4_10_GAR_Adversarial_RL.pdf
@@ -162,7 +162,7 @@
 06_autoformalization_and_faithfulness,stage-4,"Decompose, Structure, and Repair: Autoformalization via Operator Trees (DSR)",2604.19000,06_autoformalization_and_faithfulness/S4_18_DSR_Operator_Trees.pdf
 06_autoformalization_and_faithfulness,stage-4,"DRIFT: Decompose, Retrieve, Illustrate, then Formalize Theorems",2510.10815,06_autoformalization_and_faithfulness/S4_19_DRIFT_Decompose_Retrieve_Formalize.pdf
 06_autoformalization_and_faithfulness,stage-4,CRAMF: Automated Formalization via Conceptual Retrieval-Augmented LLMs,2508.06931,06_autoformalization_and_faithfulness/S4_20_CRAMF_Conceptual_Retrieval.pdf
-06_autoformalization_and_faithfulness,stage-4,LoC-Decomp: LLM Autoformalization via Logical Concept Decomposition and Iterative Feedback Correction,,
+06_autoformalization_and_faithfulness,stage-4,LoC-Decomp: LLM Autoformalization via Logical Concept Decomposition and Iterative Feedback Correction,,06_autoformalization_and_faithfulness/S4_21_LoC_Decomp_Concept_Decomposition.pdf
 06_autoformalization_and_faithfulness,stage-4,StepFun-Formalizer: Unlocking Autoformalization Potential through Knowledge-Reasoning Fusion,2508.04440,06_autoformalization_and_faithfulness/S4_22_StepFun_Formalizer.pdf
 06_autoformalization_and_faithfulness,stage-4,SITA: A Framework for Structure-to-Instance Theorem Autoformalization,2511.10356,06_autoformalization_and_faithfulness/S4_23_SITA_Structure_to_Instance.pdf
 06_autoformalization_and_faithfulness,stage-4,M2F: Automated Formalization of Mathematical Literature at Scale,2602.17016,06_autoformalization_and_faithfulness/S4_24_M2F_Literature_Formalization_Scale.pdf
